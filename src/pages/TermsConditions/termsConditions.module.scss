@@ -1,0 +1,140 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.main {
+  padding-top: 59px;
+  width: 100%;
+}
+
+.content {
+  width: 100%;
+}
+
+.contentWrapper {
+  width: 920px;
+  margin: 0 auto;
+
+  @media (max-width: 1000px) {
+    width: 100%;
+  }
+
+  .servicesInfoWrapItem {
+    @media (max-width: 768px) {
+      max-width: 100%;
+    }
+
+    h2 {
+      font-family: $extra-font;
+      font-size: 40px;
+      line-height: 1.35em;
+      text-align: left;
+      font-weight: 400;
+      margin-bottom: 54px;
+      color: $color-accent;
+    }
+
+    h3 {
+      font-family: $extra-font;
+      font-size: 18px;
+      line-height: 1.1em;
+      text-align: left;
+      font-weight: 400;
+      margin-bottom: 40px;
+      margin-top: 68px;
+      color: $color-accent;
+      text-transform: uppercase;
+    }
+
+    .servicesInfoDesc {
+      font-size: 18px;
+      line-height: 1.75em;
+      text-align: left;
+      font-weight: 600;
+      margin-bottom: 112px;
+      color: $color-accent;
+    }
+
+    .servicesInfoDescItem {
+      font-size: 18px;
+      line-height: 1.75em;
+      text-align: left;
+      font-weight: 400;
+      color: $color-accent;
+
+      span {
+        font-weight: 400;
+
+        a {
+          text-decoration: underline;
+          color: $color-accent;
+          cursor: pointer;
+        }
+      }
+      .servicesInfoDescItemEmail {
+        text-decoration: none;
+        color: $color-accent;
+        cursor: pointer;
+      }
+    }
+
+    .servicesInfoDescItemSecond {
+      font-size: 18px;
+      line-height: 1.75em;
+      text-align: left;
+      font-weight: 400;
+      color: $color-accent;
+      margin-bottom: 30px;
+
+      span {
+        font-weight: 400;
+
+        a {
+          text-decoration: underline;
+          color: $color-accent;
+          cursor: pointer;
+        }
+      }
+      .servicesInfoDescItemEmail {
+        text-decoration: none;
+        color: $color-accent;
+        cursor: pointer;
+      }
+    }
+
+    ul {
+      padding-left: 17px;
+      font-size: 18px;
+      color: $color-accent;
+
+      li {
+        .servicesInfoText {
+          line-height: 1.875em;
+          font-size: 18px;
+          font-weight: 400;
+          color: $color-accent;
+
+          span {
+            font-weight: 500;
+            a {
+              text-decoration: underline;
+              color: $color-accent;
+              cursor: pointer;
+            }
+          }
+        }
+      }
+      .servicesInfoSpace {
+        width: 100%;
+        margin-bottom: 36px;
+      }
+    }
+  }
+}
+
+.signUp {
+  width: 100%;
+  height: 145px;
+  background-color: $color-white;
+  padding-top: 56px;
+  margin: 0 auto;
+}

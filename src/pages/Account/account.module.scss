@@ -1,0 +1,350 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.main {
+  width: 100%;
+}
+
+.account {
+  width: 100%;
+}
+
+.accountWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.account__form {
+  width: 600px;
+  margin-top: 50px;
+
+  @media (max-width: 650px) {
+    width: 100%;
+  }
+
+  .account__formHeader {
+    border-bottom: 1px solid $color-accent;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+
+    @media (max-width: 576px) {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .titleWrapper {
+      h2 {
+        font-family: $extra-font;
+        font-size: 26px;
+        font-weight: 300;
+        color: $color-accent;
+        margin-bottom: 15px;
+
+        @media (max-width: 576px) {
+          text-align: center;
+        }
+      }
+      p {
+        font-size: 15px;
+        font-weight: 400;
+        color: $color-accent;
+
+        @media (max-width: 576px) {
+          text-align: center;
+        }
+      }
+      @media (max-width: 576px) {
+        margin-bottom: 20px;
+      }
+    }
+    .buttonWrapper {
+      display: flex;
+      gap: 10px;
+      .discard {
+        font-family: $extra-font;
+        font-size: 15px;
+        font-weight: 300;
+        color: $color-accent;
+        background: transparent;
+        background-color: $color-white;
+        border: 1px solid $color-accent;
+        transition: all ease-in-out 0.2s;
+        cursor: pointer;
+
+        width: 100px;
+        height: 36px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        &:hover {
+          border: 1px solid $color-accent-hover;
+          color: $color-accent-hover;
+        }
+      }
+      .update {
+        font-family: $extra-font;
+        font-size: 15px;
+        font-weight: 300;
+        color: $color-white;
+        background: transparent;
+        border: 1px solid $color-accent;
+        background-color: $color-accent;
+        transition: all ease-in-out 0.2s;
+        cursor: pointer;
+
+        width: 100px;
+        height: 36px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        &:hover {
+          border: 1px solid $color-accent-hover;
+          background-color: $color-accent-hover;
+        }
+      }
+    }
+  }
+
+  .account__displayInfo {
+    padding-bottom: 20px;
+    border-bottom: 1px solid $color-accent;
+
+    h3 {
+      font-size: 20px;
+      font-weight: 400;
+      color: $color-accent;
+      margin-top: 30px;
+      margin-bottom: 20px;
+      @media (max-width: 576px) {
+        text-align: center;
+      }
+    }
+
+    p {
+      font-size: 15px;
+      font-weight: 400;
+      color: $color-accent;
+      margin-bottom: 40px;
+      @media (max-width: 576px) {
+        text-align: center;
+      }
+    }
+
+    .form__inputWrapperLeftRight {
+      display: flex;
+      justify-content: space-between;
+
+      @media (max-width: 576px) {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .form__inputWrapper {
+        width: 280px;
+        display: flex;
+        flex-direction: column;
+        .form__label {
+          font-size: 14px;
+          font-weight: 400;
+          color: $color-accent;
+          margin-bottom: 10px;
+        }
+
+        .form__input {
+          width: 248px;
+          font-size: 16px;
+          color: $color-accent;
+          margin-bottom: 12px;
+          min-height: 40px;
+          border: 1px solid $color-accent;
+          padding: 3px 3px 3px 12px;
+
+          &:hover,
+          &:focus,
+          &:focus-visible {
+            outline: none;
+          }
+
+          &::placeholder {
+            color: $color-accent-hover;
+          }
+        }
+
+        &__error {
+          border-color: red;
+          color: red;
+
+          &::placeholder {
+            color: red;
+          }
+        }
+      }
+    }
+  }
+
+  .account__accountContent {
+    padding-top: 30px;
+    h2 {
+      font-size: 20px;
+      font-weight: 400;
+      color: $color-accent;
+      margin-bottom: 10px;
+      @media (max-width: 576px) {
+        text-align: center;
+      }
+    }
+    .accountContentDesc {
+      font-size: 15px;
+      font-weight: 400;
+      color: $color-accent;
+      margin-bottom: 25px;
+      @media (max-width: 576px) {
+        text-align: center;
+      }
+    }
+    .accountContentEmailTitle {
+      font-size: 15px;
+      font-weight: 400;
+      color: $color-accent;
+
+      @media (max-width: 576px) {
+        display: block;
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    .accountContentEmail {
+      font-size: 15px;
+      font-weight: 400;
+      color: $color-accent;
+      margin: 0;
+      // margin-bottom: 10px;
+      @media (max-width: 576px) {
+        text-align: center;
+      }
+    }
+    .accountContentChanged {
+      display: block;
+      font-size: 15px;
+      font-weight: 400;
+      color: $color-accent;
+      margin-bottom: 30px;
+      opacity: 0.5;
+      @media (max-width: 576px) {
+        text-align: center;
+      }
+    }
+
+    .form__inputWrapperLeftRight {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      position: relative;
+
+      @media (max-width: 576px) {
+        flex-direction: column;
+        align-items: center;
+      }
+      .form__inputWrapper {
+        width: 280px;
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 15px;
+        .form__label {
+          font-size: 14px;
+          font-weight: 400;
+          color: $color-accent;
+          margin-bottom: 10px;
+        }
+
+        .form__inputWrapPrivate {
+          position: relative;
+
+          .form__lock {
+            color: $color-accent;
+            margin-left: 8px;
+
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+
+            &:hover {
+              color: $color-accent-hover;
+            }
+          }
+
+          .form__unLock {
+            color: $color-accent;
+            margin-left: 8px;
+
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+
+            &:hover {
+              color: $color-accent-hover;
+            }
+          }
+        }
+
+        .form__input {
+          width: 248px;
+          font-size: 16px;
+          color: $color-accent;
+          margin-bottom: 12px;
+          min-height: 40px;
+          border: 1px solid $color-accent;
+          padding: 3px 3px 3px 12px;
+
+          &:hover,
+          &:focus,
+          &:focus-visible {
+            outline: none;
+          }
+
+          &::placeholder {
+            color: $color-accent-hover;
+          }
+        }
+
+        &__error {
+          border-color: red;
+          color: red;
+
+          &::placeholder {
+            color: red;
+          }
+        }
+      }
+
+      .form__info {
+        position: absolute;
+        top: -24px;
+        left: 153px;
+        background-color: $color-black;
+        padding: 15px;
+        z-index: 99;
+        display: none;
+
+        p {
+          font-size: 14px;
+          color: $color-white;
+          font-weight: 400;
+        }
+
+        .form__infoArrow {
+          position: absolute;
+          width: 15px;
+          height: 15px;
+          background-color: $color-black;
+          transform: rotate(45deg);
+          bottom: -7px;
+          left: 103px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,115 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.content {
+  background-color: $color-gray;
+}
+
+.contentWrap {
+  .title {
+    font-family: $extra-font;
+    font-size: 40px;
+    letter-spacing: normal;
+    line-height: 3;
+    font-weight: 600;
+    color: rgb(14, 41, 37);
+
+    @media (max-width: 390px) {
+      font-size: 30px;
+      line-height: 1.5;
+    }
+  }
+}
+
+.account__form {
+  width: 100%;
+  margin-top: 10px;
+
+  @media (max-width: 650px) {
+    width: 100%;
+  }
+
+  .form__inputWrapper {
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    .form__label {
+      font-size: 14px;
+      font-weight: 400;
+      color: $color-accent;
+      margin-bottom: 10px;
+    }
+
+    .form__input {
+      width: 248px;
+      font-size: 16px;
+      color: $color-accent;
+      margin-bottom: 12px;
+      min-height: 40px;
+      border: 1px solid $color-accent;
+      padding: 3px 3px 3px 12px;
+
+      &:hover,
+      &:focus,
+      &:focus-visible {
+        outline: none;
+      }
+
+      &::placeholder {
+        color: $color-accent-hover;
+      }
+    }
+
+    .form__input_error {
+      border-color: $color-red;
+    }
+
+    &__error {
+      border-color: red;
+      color: red;
+
+      &::placeholder {
+        color: red;
+      }
+    }
+  }
+
+  .account__formHeader {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+
+    @media (max-width: 576px) {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .buttonWrapper {
+      display: flex;
+      gap: 10px;
+      .update {
+        font-family: $extra-font;
+        font-size: 15px;
+        font-weight: 300;
+        color: $color-white;
+        background: transparent;
+        border: 1px solid $color-accent;
+        background-color: $color-accent;
+        transition: all ease-in-out 0.2s;
+        cursor: pointer;
+        margin-top: 20px;
+
+        width: 100px;
+        height: 36px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        &:hover {
+          border: 1px solid $color-accent-hover;
+          background-color: $color-accent-hover;
+        }
+      }
+    }
+  }
+}

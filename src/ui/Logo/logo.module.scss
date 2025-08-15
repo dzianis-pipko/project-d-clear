@@ -1,0 +1,19 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.logo {
+  max-width: 90px;
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+
+  @include media-up(sm) {
+    margin-right: auto;
+    margin-left: 0;
+  }
+
+  @include media-up(lg) {
+    max-width: 126px;
+    margin-right: 0;
+  }
+}

@@ -1,0 +1,129 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.main {
+  width: 100%;
+}
+
+.stock {
+  width: 100%;
+  margin-bottom: 647px;
+  overflow: auto;
+
+  .stockTitleWrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+
+    .stockTitle {
+      width: 773px;
+      font-family: $extra-font;
+      font-size: 56px;
+      color: $color-accent;
+      font-weight: 300;
+      margin-bottom: 76px;
+      text-align: center;
+
+      @media (max-width: 992px) {
+        width: 100%;
+      }
+
+      @include media-down(md) {
+        font-size: 28px;
+      }
+    }
+  }
+}
+
+table {
+  max-width: 921px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  thead {
+    background-color: $color-accent;
+    color: $color-white;
+    border-top: 2px solid $color-black;
+    border-left: 2px solid $color-black;
+    border-right: 2px solid $color-black;
+    border-spacing: 0;
+    width: 100%;
+    overflow-x: auto;
+
+    th {
+      width: 150px;
+      height: 60px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+  }
+
+  tbody {
+    border-bottom: 2px solid $color-black;
+    border-left: 2px solid $color-black;
+    border-right: 2px solid $color-black;
+    border-spacing: 0;
+    width: 100%;
+    overflow-x: auto;
+    .rowData {
+      background-color: $color-white;
+      transition: all 0.2s ease-in-out;
+
+      &:hover {
+        background-color: $color-gray;
+      }
+    }
+
+    td {
+      width: calc(100% / 6);
+      height: 60px;
+      vertical-align: center;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 300;
+
+      .tableImgWrap {
+        display: flex;
+        justify-content: center;
+        img {
+          height: 100px;
+          object-fit: contain;
+        }
+      }
+    }
+  }
+}
+
+.requestBtn {
+  padding: 12px 24px;
+  background-color: $color-accent;
+  color: $color-white;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  display: block;
+  max-width: 130px;
+  min-width: 130px;
+  
+  &:hover {
+    background-color: $color-accent-hover;
+    transition: 0.3s;
+  }
+}
+
+.shareLabel {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.shareButton {
+  border: none;
+  background: none;
+}
+
+.noPollsText {
+  color: $color-accent;
+}

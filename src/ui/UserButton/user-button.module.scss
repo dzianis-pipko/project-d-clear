@@ -1,0 +1,33 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.button {
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  cursor: pointer;
+  width: 26px;
+  height: 26px;
+  -webkit-border-radius: 50%;
+  -moz-border-radius: 50%;
+  border-radius: 50%;
+  overflow: hidden;
+
+  @include media-down(xs) {
+    margin-left: auto;
+  }
+}
+
+.icon {
+  background-color: $color-accent;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &Sign {
+    font-size: 13px;
+    color: $color-white;
+  }
+}

@@ -1,0 +1,43 @@
+/* Media queries */
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1440px,
+);
+
+/* Fonts */
+$main-font: Avenir, -apple-system, system-ui, sans-serif;
+$extra-font: "Brandon-Grot", -apple-system, system-ui, sans-serif;
+$fallback-font: ProximaNova, -apple-system, system-ui, sans-serif;
+
+/* Colors */
+$color-black: #000000;
+$color-white: #ffffff;
+$color-red: rgb(251, 39, 50);
+$color-gray: rgb(240, 244, 241);
+$color-white-light: rgb(255, 254, 252);
+$color-accent: rgb(42, 124, 111);
+$color-accent-hover: rgb(64, 188, 168);
+$color-accent-hover-dark: rgb(28, 83, 74);
+$color-accent-light: rgb(169, 226, 217);
+$color-accent-extraLight: rgb(205, 240, 234);
+
+$color-modal-bg: #1c1c21;
+$color-primary-light: #f2f2f3;
+$color-accent-2: #4c4cff;
+$color-green: #2a7c6f;
+$color-greenBlack: rgb(28, 83, 74);
+
+$color-text: rgb(14, 41, 37);
+$color-whiteGray: #fffefc;
+
+$color-bg-overlay: rgba(42, 124, 111, 0.23);
+
+$color-nav-bg: rgb(189, 233, 226);
+$color-input: #e5ebfa;
+$color-inputBorder: rgb(11, 47, 91);
+$color-inputText: rgb(29, 103, 205);
+$color-inputBg: rgb(218, 226, 220);

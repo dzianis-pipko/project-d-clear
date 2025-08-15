@@ -1,0 +1,11 @@
+@import "../utils/mixins";
+$font-directory: "/fonts";
+
+@include font($font_directory, 'Avenir', 'Avenir-Book', 'normal', 'normal');
+@include font($font_directory, 'Avenir', 'Avenir-Light', 300, 'normal');
+@include font($font_directory, 'Avenir', 'Avenir-Medium', 500, 'normal');
+@include font($font_directory, 'Brandon-Grot', 'BrandonGrotesque-Bold', 700, 'normal');
+@include font($font_directory, 'Brandon-Grot', 'BrandonGrotesque-Light', 300, 'normal');
+@include font($font_directory, 'Brandon-Grot', 'BrandonGrotesque-Medium', 500, 'normal');
+@include font($font_directory, 'Brandon-Grot', 'BrandonGrotesque-Regular', 'normal', 'normal');
+@include font($font_directory, 'ProximaNova', 'ProximaNova-Regular', 'normal', 'normal');

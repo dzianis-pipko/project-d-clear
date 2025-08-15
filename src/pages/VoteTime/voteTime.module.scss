@@ -1,0 +1,192 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.main {
+    width: 100%;
+    background: $color-accent-light;
+    padding: 150px 0;
+    @include media-down(md) {
+        padding: 120px 0;
+    }
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title {
+    font-family: $main-font;
+    font-weight: 300;
+    font-size: 72px;
+    text-align: center;
+    color: $color-greenBlack;
+    margin-bottom: 24px;
+
+    @include media-down(md) {
+        font-size: 31px;
+    }
+}
+
+.content {
+    width: 80%;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 34px;
+    @include media-down(md) {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+}
+
+.contentBlock {
+    display: flex;
+    flex-direction: column;
+}
+
+.bottomContent {
+    width: 70%;
+    @include media-down(md) {
+        width: 100%;
+    }
+}
+
+.textWrapper {
+    margin-bottom: 24px;
+    @include media-up(md) {
+        width: 85%;
+    }
+}
+
+.text {
+    font-size: 18px;
+    line-height: 35px;
+    font-weight: 400;
+    color: rgb(42, 124, 111);
+}
+
+.btnsWrapper {
+    width: 100%;
+    margin-top: 24px;
+    display: flex;
+    gap: 50px;
+    align-self: flex-end;
+    
+    @include media-down(md) {
+        justify-content: space-between;
+    }
+
+    @include media-down(sm) {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+.btn {
+    flex: 0 1 40%;
+    transition: all 0.2s ease, visibility 0s;
+    background: $color-accent;
+    color: $color-primary-light;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid $color-accent;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    padding: 20px 7px;
+
+    &:hover {
+      background: $color-accent-hover;
+    }
+
+
+}
+
+.icon {
+    width: 30px;
+    height: 25px;
+}
+
+.link {
+    text-decoration: none;
+    font-family: $extra-font;
+    font-size: 18px;
+    text-align: left;
+    font-weight: 500;
+    color: rgb(42, 124, 111);
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+}
+
+.form {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+
+    @include media-down(sm) {
+        flex-direction: column;
+        gap: 24px;
+    }
+}
+
+.formContent {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1 1 50%;
+    @include media-down(sm) {
+        width: 100%;
+    }
+}
+
+.label {
+    font-size: 18px;
+    line-height: 35px;
+    font-weight: 400;
+    color: rgb(42, 124, 111);
+}
+
+.input {
+    transition: all 0.2s ease;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    padding: 20px 7px;
+    border: 2px solid $color-accent;
+    outline: none;
+}
+
+.formBtn {
+    flex: 1 1 40%;
+    transition: all 0.2s ease, visibility 0s;
+    background: $color-accent;
+    color: $color-primary-light;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border: 2px solid $color-accent;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    padding: 20px 7px;
+
+    &:hover {
+      background: $color-accent-hover;
+    }
+
+    @include media-down(sm) {
+        width: 100%;
+    }
+}

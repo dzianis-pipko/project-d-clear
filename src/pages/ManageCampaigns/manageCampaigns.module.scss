@@ -1,0 +1,142 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.main {
+    width: 100%;
+    background: $color-accent-light;
+    padding: 150px 0;
+
+    @include media-down(md) {
+        padding: 120px 0;
+    }
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    gap: 24px;
+}
+
+.title {
+    font-family: $main-font;
+    font-weight: 300;
+    font-size: 72px;
+    text-align: center;
+    color: $color-greenBlack;
+
+    @include media-down(sm) {
+        font-size: 31px;
+    }
+}
+
+.subtitle {
+    font-size: 22px;
+    color: $color-greenBlack;
+    margin-bottom: 48px;
+    width: 90%;
+    text-align: center;
+
+    @include media-down(sm) {
+        width: 100%;
+    }
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: -50px;
+    right: -20px;
+
+    @include media-down(md) {
+        position: static;
+    }
+}
+
+.goback {
+    position: absolute;
+    top: -50px;
+    left: -20px;
+    
+    @include media-down(lg) {
+        left: 20px;
+        top: -60px;
+    }
+}
+
+.content {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+
+    @include media-down(md) {
+        width: 100%;
+    }
+}
+
+.contentTitle {
+    text-align: center;
+    font-size: 48px;
+    width: 100%;
+    margin-bottom: 24px;
+    color: $color-greenBlack;
+    font-weight: 400;
+
+    @include media-down(md) {
+        font-size: 38px;
+    }
+
+    @include media-down(sm) {
+        font-size: 32px;
+    }
+}
+
+
+.row {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 24px;
+
+    & .info:nth-child(2) {
+        @include media-down(md) {
+            flex-direction: column;
+        }
+    }
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+
+    @include media-down(md) {
+        flex-direction: column-reverse;
+    }
+}
+
+.infoText {
+    flex: 1 1 auto;
+
+}
+
+.infoBtn {
+    min-width: 200px;
+    border: none;
+    background-color: $color-accent;
+    color: $color-white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+    &:hover {
+        background-color: $color-accent-hover;
+    }
+
+    @include media-down(md) {
+        width: 100%;
+        min-width: unset;
+    }
+}

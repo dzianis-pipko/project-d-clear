@@ -1,0 +1,22 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.browseFile {
+    width: 100%;
+    margin-top: 24px;
+    transition: all 0.2s ease, visibility 0s;
+    background: $color-green;
+    color: $color-primary-light;
+    cursor: pointer;
+    border: 1px solid $color-accent;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    padding: 5px 7px;
+    text-decoration: none;
+    border-radius: 12px;
+
+    &:hover {
+        background: $color-greenBlack;
+    }
+}

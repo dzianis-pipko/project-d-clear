@@ -1,0 +1,148 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.modal__inner {
+  width: 100%;
+  height: 100%;
+
+  z-index: 99;
+
+  .modal__body {
+    width: 766px;
+    height: 100%;
+    background-color: $color-greenBlack;
+    position: relative;
+    overflow: auto;
+
+    padding-top: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @media (max-width: 992px) {
+      width: 590px;
+    }
+
+    @media (max-width: 768px) {
+      width: 100%;
+    }
+
+    @media (max-width: 576px) {
+      padding: 0 15px;
+      padding-top: 70px;
+    }
+
+    h2 {
+      width: 513px;
+      color: $color-white-light;
+      font-size: 61px;
+      line-height: 1em;
+      text-align: center;
+      margin-bottom: 30px;
+
+      @media (max-width: 576px) {
+        width: 100%;
+        font-size: 43px;
+      }
+    }
+    p {
+      width: 496px;
+      color: $color-white-light;
+      font-size: 19px;
+      line-height: normal;
+      text-align: center;
+      margin-bottom: 20px;
+      @media (max-width: 576px) {
+        width: 100%;
+        font-size: 16px;
+      }
+    }
+    margin-bottom: 20px;
+  }
+
+  .modal__form {
+    width: 496px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    @media (max-width: 576px) {
+      width: 100%;
+      align-items: center;
+    }
+
+    .form__inputWrapper {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 11px;
+
+      .form__label {
+        font-size: 15px;
+        line-height: 1;
+        font-weight: 400;
+        margin-bottom: 10px;
+      }
+
+      .form__inputButton {
+        @media (max-width: 576px) {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+
+      .form__input {
+        width: 311px;
+        height: 48px;
+        border: 5px solid $color-input;
+        background: $color-input;
+        transition: all 0.2s ease-in-out;
+        padding: 3px 3px 3px 17px;
+        outline: none;
+        color: $color-inputText;
+
+        &:hover {
+          background: $color-white;
+          border: 5px solid $color-inputBorder;
+        }
+        @media (max-width: 576px) {
+          width: 260px;
+        }
+      }
+      .form__error {
+        border: 5px solid $color-red;
+      }
+    }
+
+    .form__submit {
+      width: 153px;
+      height: 48px;
+      font-size: 20px;
+      font-weight: 500;
+      border: 0;
+      background-color: $color-green;
+      color: $color-white;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+
+      &:hover {
+        background-color: $color-black;
+      }
+
+      @media (max-width: 576px) {
+        margin-top: 15px;
+      }
+    }
+
+    .form__submitFinish {
+      margin-top: 15px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      p {
+        width: 317px;
+        font-size: 14px;
+        font-weight: 400;
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.signUpLinkWrap {
+  width: 412px;
+  margin: 0 auto;
+
+  @media (max-width: 768px) {
+    width: 290px;
+  }
+
+  .signUpLink {
+    transition: all 0.2s ease, visibility 0s;
+    background: $color-accent;
+    color: $color-primary-light;
+    text-decoration: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+    font-size: 15px;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+
+    padding: 20px 7px;
+
+    &:hover {
+      background: $color-accent-hover;
+    }
+
+    &:hover .iconRight {
+      color: $color-white;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 12px;
+
+      padding: 12px 7px;
+    }
+
+    .signUpIconRight {
+      color: $color-primary-light;
+      width: 10px;
+      height: 10px;
+      transition: all 0.2s ease, visibility 0s;
+    }
+  }
+}

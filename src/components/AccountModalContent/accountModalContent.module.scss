@@ -1,0 +1,181 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.modal__inner {
+  width: 100%;
+  height: 100%;
+
+  z-index: 99;
+
+  .modal__body {
+    width: 580px;
+    height: 100%;
+    background-color: $color-white;
+    position: relative;
+    overflow: auto;
+    padding: 30px;
+
+    padding-top: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    @media (max-width: 650px) {
+      width: 380px;
+    }
+
+    @media (max-width: 420px) {
+      width: 320px;
+    }
+
+    h2 {
+      color: $color-black;
+      font-size: 20px;
+      line-height: 1em;
+      text-align: left;
+      margin-bottom: 30px;
+      font-weight: 300;
+    }
+    margin-bottom: 20px;
+  }
+
+  .modal__form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    .form_radio_btn {
+      padding: 15px;
+      border: 1px solid #000;
+      width: 100%;
+
+      background-color: rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+
+      display: flex;
+      align-items: center;
+      input {
+      }
+
+      .form__input[type="radio"] {
+        display: none;
+
+        &:checked + .form__labelInput:after {
+          content: "";
+          display: inline-block;
+
+          position: absolute;
+          left: 3px;
+          bottom: 4px;
+          border-radius: 50%;
+          width: 12px;
+          height: 12px;
+          background-color: $color-black;
+        }
+      }
+      .form__labelInput {
+        display: inline-block;
+        cursor: pointer;
+        position: relative;
+        padding-left: 25px;
+        margin-right: 0;
+        line-height: 18px;
+        user-select: none;
+
+        &::before {
+          content: "";
+          display: inline-block;
+          width: 18px;
+          height: 18px;
+          position: absolute;
+          left: 0;
+          bottom: 1px;
+          border-radius: 50%;
+          border: 1px solid $color-black;
+        }
+      }
+
+      .radio_btn_info {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin-left: 10px;
+
+        .radio_btn_infoTitle {
+          font-size: 16px;
+          font-weight: 400;
+          color: $color-black;
+        }
+
+        .radio_btn_infoText {
+          font-size: 12px;
+          font-weight: 400;
+          color: $color-black;
+          margin: 0;
+        }
+      }
+
+      .form__lock {
+        color: $color-black;
+      }
+      .form__unLock {
+        color: $color-black;
+      }
+    }
+  }
+}
+
+.form__inputWrapper {
+  display: flex;
+  align-items: center;
+  .form__input[type="radio"] {
+    display: none;
+
+    &:checked + .form__labelInput:after {
+      content: "";
+      display: inline-block;
+
+      position: absolute;
+      left: 3px;
+      bottom: 4px;
+      border-radius: 50%;
+      width: 12px;
+      height: 12px;
+      background-color: $color-accent;
+    }
+  }
+  .form__labelInput {
+    display: inline-block;
+    cursor: pointer;
+    position: relative;
+    padding-left: 25px;
+    margin-right: 0;
+    line-height: 18px;
+    user-select: none;
+
+    &::before {
+      content: "";
+      display: inline-block;
+      width: 18px;
+      height: 18px;
+      position: absolute;
+      left: 0;
+      bottom: 1px;
+      border-radius: 50%;
+      border: 1px solid $color-accent;
+    }
+  }
+
+  // .form__input[type="radio"]:checked + .form__labelInput:before {
+
+  // }
+
+  .form__label {
+    font-family: $extra-font;
+    font-size: 16px;
+    font-weight: 400;
+    margin-left: 16px;
+    color: $color-accent;
+  }
+}

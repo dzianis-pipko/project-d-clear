@@ -1,0 +1,236 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formButton {
+    flex: 1 1 100%;
+    margin-top: 48px;
+    transition: all 0.2s ease, visibility 0s;
+    background: $color-green;
+    color: $color-primary-light;
+    cursor: pointer;
+    border: 1px solid $color-accent;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    padding: 20px 7px;
+    text-decoration: none;
+    border-radius: 12px;
+
+    &:hover {
+        background: $color-greenBlack;
+    }
+}
+
+.inputWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.label {
+    font-size: 20px;
+    color: $color-greenBlack;
+}
+
+.input {
+    background-color: $color-gray;
+    border: 1px solid $color-accent;
+    outline: none;
+    padding: 20px 7px;
+    border-radius: 12px;
+    font-size: 18px;
+}
+
+.input_error {
+    border-color: $color-red;
+}
+
+.responseTypeBlock {
+    margin-bottom: 24px;
+}
+
+.responseTypeSelect {
+    padding: 20px 20px 20px 20px;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+}
+
+.input__error {
+    border-color: red;
+    color: red;
+}
+
+.mainInfo {
+    padding: 12px 0 24px;
+    border-radius: 12px;
+    background-color: $color-accent-extraLight;
+    margin-bottom: 24px;
+}
+
+.sectionTitle {
+    text-align: center;
+    font-size: 22px;
+    font-family: $main-font;
+    margin-bottom: 24px;
+}
+
+.mainContent {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    & .inputWrapper {
+        width: 45%;
+
+        @include media-down(md) {
+            width: 100%;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+        }
+    }
+
+    @include media-down(md) {
+        flex-direction: column;
+    }
+}
+
+.questions {
+    padding: 12px 26px 24px;
+    border-radius: 12px;
+    background-color: $color-accent-extraLight;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+    position: relative;
+}
+
+.questionInput {
+    margin-bottom: 24px;
+}
+
+.addQuestionBtn {
+    align-self: center;
+    border-radius: 50%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 50px;
+    height: 50px;
+    overflow: hidden;
+    margin-top: 24px;
+
+    span {
+        display: block;
+        width: 50px;
+        height: 50px;
+        box-sizing: border-box;
+        display: grid;
+        place-items: center;
+    }
+}
+
+.answers {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.addAnswerBtn {
+    font-size: 18px;
+    padding: 12px;
+    margin-top: 24px;
+}
+
+.answerRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    & .inputWrapper {
+        flex: 0 1 90%;
+    }
+}
+
+.answerDelBtn {
+    border: none;
+    width: 50px;
+    height: 50px;
+    background: none;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+
+    &:hover {
+        color: red;
+        background: $color-gray;
+        border-radius: 50%;
+    }
+
+    .answerDelBtnIcon {
+        width: 80%;
+        height: 80%;
+    }
+}
+
+.circleBtn {
+    position: absolute;
+    top: 50%;
+    margin: 0;
+    width: 40px;
+    height: 40px;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 0;
+
+    &.first {
+        left: -20px;
+    }
+
+    &.second {
+        right: -20px;
+    }
+}
+
+.proxyWrapper {
+    position: relative;
+    border-bottom: 1px solid $color-bg-overlay;
+    width: 100%;
+}
+
+.proxyLink {
+    color: $color-accent;
+    font-size: 18px;
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.proxyClear {
+    position: absolute;
+    top: -15px;
+    right: -10px;
+    color: $color-red;
+    font-size: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    @include media-down(md) {
+        right: 0;
+    }
+}

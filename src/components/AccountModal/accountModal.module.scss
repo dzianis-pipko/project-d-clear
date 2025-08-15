@@ -1,0 +1,63 @@
+@import "../../assets/scss/utils/variables";
+@import "../../assets/scss/utils/mixins";
+
+.accountModal {
+  color: $color-primary-light;
+  min-width: 200px;
+  position: fixed;
+  bottom: 0;
+  overflow-y: auto;
+  z-index: 2;
+
+  // @media (max-width: 768px) {
+  //   left: 10% !important;
+  // }
+}
+
+.modal__motion {
+  width: 100%;
+  height: 100%;
+}
+
+.accountModalCloseClass {
+  width: 24px !important;
+  height: 24px !important;
+  font-size: 0;
+  border: none;
+  background-color: transparent;
+  position: absolute;
+  cursor: pointer;
+  z-index: 1;
+  top: 30px !important;
+  right: 30px !important;
+
+  &:before,
+  &:after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 24px;
+    height: 1px;
+    border-radius: 0px !important;
+    background-color: $color-black !important;
+  }
+
+  &:before {
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+
+  &:after {
+    transform: translate(-50%, -50%) rotate(-45deg);
+  }
+}
+
+.accountModalOverlayClass {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba($color-black, 0.6);
+  z-index: 1;
+}
